@@ -20,6 +20,8 @@ I'm a Materials Science and Engineering graduate from the University of Rajshahi
 
 ### Tools
 OriginPro, AutoCAD, BIOVIA Materials Studio (basic molecular modeling), R 
+### My CV
+[View my CV (PDF)](https://github.com/Nafiul581/Nafiul581/blob/main/Nafiul-Islam-cv.pdf)
 
 ### Contact
 I'm looking for a research-based Master's program with experimental work. Reach me at nafiul581@gmail.com
